@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta property="og:image" content="logo.png">
+  <title>CourtView</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CourtView – Unseen angles. Court-level tennis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/png" sizes="16x16" href="logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
+  <link rel="shortcut icon" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FL42Z6E3EX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FL42Z6E3EX');
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #000;
+      color: #fff;
+      margin: 0;
+    }
+
+    .page {
+      min-height: 75vh;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .logo-container {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    }
+
+    .logo-container img {
+      width: 85%;
+      height: auto;
+      border-radius: 50%;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin: 0 0 0.3rem;
+    }
+
+    p.tagline {
+      font-size: 1rem;
+      font-weight: 300;
+      color: #b5b5b5;
+      line-height: 1.7;
+      letter-spacing: 0.02em;
+      margin-top: 0;
+      margin-bottom: 2rem;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 260px;
+    }
+
+    a.button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      background: #111;
+      border: 1px solid #333;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.9rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+
+    a.button:hover {
+      background: #fff;
+      color: #000;
+      transform: translateY(-2px);
+    }
+
+    .fa-brands {
+      font-size: 1.2rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: #777;
+    }
+
+    @media (max-width: 480px) {
+      .logo-container {
+        width: 140px;
+        height: 140px;
+        margin-bottom: 1.2rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      p.tagline {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 1.6rem;
+      }
+
+      .links {
+        max-width: 220px;
+        gap: 0.8rem;
+      }
+
+      a.button {
+        font-size: 0.85rem;
+        padding: 0.8rem 1rem;
+      }
+
+      a.button.email {
+        border: 1px solid #fff;
+        background: #000;
+        font-weight: 500;
+      }
+
+      a.button.email:hover {
+        background: #fff;
+        color: #000;
+        transform: translateY(-2px);
+      }
+      
+      a.button[href*="pongbotsports"] {
+        border-color: #00ff9d;
+        color: #00ff9d;
+      }
+
+      a.button[href*="pongbotsports"]:hover {
+        background: #00ff9d;
+        color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="logo-container">
+      <img class="logo" src="logo.png" alt="CourtView Logo">
+    </div>
+
+    <h1>CourtView</h1>
+    <p class="tagline">
+      Unseen angles. Court-level tennis.
+    </p>
+
+    <div class="links">
+      <a class="button" href="https://instagram.com/courtviewtennis" target="_blank">
+        <i class="fa-brands fa-instagram"></i> Instagram</a>
+      <a class="button" href="https://youtube.com/@courtviewtennis" target="_blank">
+        <i class="fa-brands fa-youtube"></i> YouTube</a>
+      <a class="button" href="https://tiktok.com/@courtview.tennis" target="_blank">
+        <i class="fa-brands fa-tiktok"></i> TikTok</a>
+
+      <!-- New PongBot button -->
+      <a class="button" href="https://store.pongbotsports.com/aff/1700/" target="_blank">
+        <i class="fa-solid fa-robot"></i> PongBot</a>
+
+      <a class="button email" href="mailto:contact@courtviewtennis.com">
+        <i class="fa-solid fa-envelope"></i> Contact
+      </a>
+    </div>
+
+
+    <footer>© 2024 CourtView</footer>
+  </div>
+</body>
+</html>
