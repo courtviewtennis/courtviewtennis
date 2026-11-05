@@ -1,202 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta property="og:image" content="logo.png">
-  <title>CourtView</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="CourtView – Unseen angles. Court-level tennis." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="icon" type="image/png" sizes="16x16" href="logo.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
-  <link rel="shortcut icon" href="logo.png">
-  <link rel="apple-touch-icon" href="logo.png">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111214">
+<meta name="description" content="CourtView — Unseen angles. Court-level tennis.">
+<meta property="og:title" content="CourtView">
+<meta property="og:description" content="Unseen angles. Court-level tennis.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" type="image/png" href="logo.png">
+<title>CourtView — Unseen angles. Court-level tennis.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FL42Z6E3EX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date()); gtag('config', 'G-FL42Z6E3EX');
+</script>
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FL42Z6E3EX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-FL42Z6E3EX');
-  </script>
-
-  <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background: #000;
-      color: #fff;
-      margin: 0;
-    }
-
-    .page {
-      min-height: 75vh;
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .logo-container {
-      width: 180px;
-      height: 180px;
-      border-radius: 50%;
-      border: 2px solid #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      margin-bottom: 1.5rem;
-      box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
-    }
-
-    .logo-container img {
-      width: 85%;
-      height: auto;
-      border-radius: 50%;
-    }
-
-    h1 {
-      font-size: 2rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      margin: 0 0 0.3rem;
-    }
-
-    p.tagline {
-      font-size: 1rem;
-      font-weight: 300;
-      color: #b5b5b5;
-      line-height: 1.7;
-      letter-spacing: 0.02em;
-      margin-top: 0;
-      margin-bottom: 2rem;
-    }
-
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      width: 100%;
-      max-width: 260px;
-    }
-
-    a.button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-      background: #111;
-      border: 1px solid #333;
-      color: #fff;
-      text-decoration: none;
-      padding: 0.9rem 1.2rem;
-      border-radius: 999px;
-      font-size: 0.95rem;
-      transition: all 0.2s ease;
-    }
-
-    a.button:hover {
-      background: #fff;
-      color: #000;
-      transform: translateY(-2px);
-    }
-
-    .fa-brands {
-      font-size: 1.2rem;
-    }
-
-    footer {
-      margin-top: 2rem;
-      font-size: 0.75rem;
-      color: #777;
-    }
-
-    @media (max-width: 480px) {
-      .logo-container {
-        width: 140px;
-        height: 140px;
-        margin-bottom: 1.2rem;
-      }
-
-      h1 {
-        font-size: 1.6rem;
-      }
-
-      p.tagline {
-        font-size: 0.9rem;
-        line-height: 1.5;
-        margin-bottom: 1.6rem;
-      }
-
-      .links {
-        max-width: 220px;
-        gap: 0.8rem;
-      }
-
-      a.button {
-        font-size: 0.85rem;
-        padding: 0.8rem 1rem;
-      }
-
-      a.button.email {
-        border: 1px solid #fff;
-        background: #000;
-        font-weight: 500;
-      }
-
-      a.button.email:hover {
-        background: #fff;
-        color: #000;
-        transform: translateY(-2px);
-      }
-      
-      a.button[href*="pongbotsports"] {
-        border-color: #00ff9d;
-        color: #00ff9d;
-      }
-
-      a.button[href*="pongbotsports"]:hover {
-        background: #00ff9d;
-        color: #000;
-      }
-    }
-  </style>
-</head>
-<body>
-  <div class="page">
-    <div class="logo-container">
-      <img class="logo" src="logo.png" alt="CourtView Logo">
-    </div>
-
-    <h1>CourtView</h1>
-    <p class="tagline">
-      Unseen angles. Court-level tennis.
-    </p>
-
-    <div class="links">
-      <a class="button" href="https://instagram.com/courtviewtennis" target="_blank">
-        <i class="fa-brands fa-instagram"></i> Instagram</a>
-      <a class="button" href="https://youtube.com/@courtviewtennis" target="_blank">
-        <i class="fa-brands fa-youtube"></i> YouTube</a>
-      <a class="button" href="https://tiktok.com/@courtview.tennis" target="_blank">
-        <i class="fa-brands fa-tiktok"></i> TikTok</a>
-
-      <!-- New PongBot button -->
-      <a class="button" href="https://store.pongbotsports.com/aff/1700/" target="_blank">
-        <i class="fa-solid fa-robot"></i> PongBot</a>
-
-      <a class="button email" href="mailto:contact@courtviewtennis.com">
-        <i class="fa-solid fa-envelope"></i> Contact
-      </a>
-    </div>
-
-
-    <footer>© 2024 CourtView</footer>
-  </div>
-</body>
-</html>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111214;--fg:#f4f4f1;--muted:#96989b;--line:#303236;--accent:#d5ee55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1040px,calc(100% - 64px));margin:auto}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font-weight:700;letter-spacing:-.05em}
+.brand img{width:38px;height:38px;object-fit:cover;border-radius:50%}
+.meta,.eyebrow,small{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:var(--muted)}
+.meta span{color:var(--accent)}
+main{padding:clamp(82px,13vw,150px) 0 105px}
+.hero{max-width:790px}
+.eyebrow{color:var(--accent);margin:0 0 28px}
+h1{font-size:clamp(54px,9.2vw,112px);line-height:.94;letter-spacing:-.085em;font-weight:600;margin:0;max-width:800px}
+h1 em{font-style:normal;color:#85888b}
+.intro{font-size:17px;line-height:1.7;color:#b4b6b7;max-width:440px;margin:30px 0 0}
+.links{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:76px}
+.link{min-height:100px;padding:22px 20px 20px 0;text-decoration:none;color:var(--fg);display:flex;align-items:center;justify-content:space-between;gap:15px}
+.link+.link{border-left:1px solid var(--line);padding-left:22px}
+.link strong{font-size:17px;font-weight:500;letter-spacing:-.03em}
+.link span{font-family:'Space Mono',monospace;color:var(--muted);font-size:10px}
+.link:hover strong,.link:hover span{color:var(--accent)}
+.lower{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-top:46px}
+.lower p{font-size:13px;color:var(--muted);line-height:1.7;margin:0;max-width:440px}
+.lower a{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:1px solid #777;padding-bottom:6px;white-space:nowrap}
+.lower a:hover{color:var(--accent);border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;gap:20px;color:#707276;font:10px 'Space Mono',monospace;letter-spacing:.08em}
+@media(max-width:650px){.wrap{width:calc(100% - 40px)}header{height:72px}.meta{font-size:8px}main{padding:76px 0 70px}.intro{font-size:15px}.links{grid-template-columns:1fr;margin-top:54px}.link{min-height:67px;padding:0 2px}.link+.link{border-left:0;border-top:1px solid var(--line);padding-left:2px}.lower{align-items:flex-start;flex-direction:column;margin-top:32px}footer{font-size:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap">
+<header><a class="brand" href="#"><img src="logo.png" alt="CourtView"><span>COURTVIEW</span></a><div class="meta"><span>Independent tennis media</span> · Est. 2024</div></header>
+<main>
+<section class="hero"><p class="eyebrow">Tennis, from another angle.</p><h1>Unseen angles.<br><em>Court-level tennis.</em></h1><p class="intro">A different perspective on the game. Raw moments, closer views, and the details you don't usually get to see.</p></section>
+<nav class="links" aria-label="CourtView channels">
+<a class="link" href="https://instagram.com/courtviewtennis" target="_blank" rel="noopener"><strong>Instagram</strong><span>01 ↗</span></a>
+<a class="link" href="https://youtube.com/@courtviewtennis" target="_blank" rel="noopener"><strong>YouTube</strong><span>02 ↗</span></a>
+<a class="link" href="https://tiktok.com/@courtview.tennis" target="_blank" rel="noopener"><strong>TikTok</strong><span>03 ↗</span></a>
+</nav>
+<section class="lower"><p>For partnerships, equipment and everything in between.</p><div style="display:flex;gap:25px;flex-wrap:wrap"><a href="https://store.pongbotsports.com/aff/1700/" target="_blank" rel="noopener">PongBot ↗</a><a href="mailto:contact@courtviewtennis.com">Get in touch ↗</a></div></section>
+</main>
+<footer><span>© 2024–2026 COURTVIEW</span><span>UNSEEN ANGLES / COURT-LEVEL TENNIS</span></footer>
+</div></body></html>
